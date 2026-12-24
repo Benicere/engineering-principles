@@ -8,11 +8,7 @@
 > `00_PRINCIPIOS_DE_ORO.md`) que decían cosas parecidas en dos lugares. Los dos quedaron
 > archivados con fecha y motivo (fuera de este repo).
 >
-> Cada regla tiene cuatro partes: **la regla**, **por qué** (el error que la originó),
-> **cómo se rompe** y **cómo se verifica en un proyecto**. La última parte es la que
-> acerca la regla a lo que se hace de verdad: si no se puede verificar, es una opinión.
-
----
+[Ver un caso por regla](CASOS.md). Cada ejemplo lleva al código, al test o al informe que lo respalda.
 
 ## Cómo se usa
 

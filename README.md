@@ -1,11 +1,22 @@
-# engineering-principles
+# Engineering principles
 
-> **Status:** in use across all my projects · Reviewed: 24/12/2026 · 🇪🇸 [Español](README.es.md)
+[21 worked examples](CASOS.md) · [Español](README.es.md) · [![Documentation](https://github.com/Benicere/engineering-principles/actions/workflows/ci.yml/badge.svg)](https://github.com/Benicere/engineering-principles/actions/workflows/ci.yml)
 
-The rules, project archetypes and documentation protocol I apply to every project I start or
-maintain, by hand or with AI coding tools. Every rule was written after a real mistake, and each one
-says **why** it exists, **how it gets broken** and **how to check it** in a project. The files are in
-Spanish, my working language.
+A collector stayed online for 42 days while four of its five jobs were down.
+That incident changed what I monitor. Now I check how fresh each table is.
+
+```mermaid
+flowchart LR
+    A["Collector is running"] --> B["Check the last write per table"]
+    B --> C{"Data on time?"}
+    C -->|Yes| D["Continue"]
+    C -->|No| E["Alert on the stale feed"]
+```
+
+Follow the [incident report](https://github.com/Benicere/alpha-bot/blob/main/docs/postmortems/2026-04-15_collector_zombie.md)
+to [the health check](https://github.com/Benicere/alpha-bot/blob/main/tools/ops/healthcheck.py).
+The [case index](CASOS.md) links every rule to a specific revision of a public project.
+The working documents are in Spanish.
 
 ## How it is used
 

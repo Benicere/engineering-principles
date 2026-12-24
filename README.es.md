@@ -1,12 +1,21 @@
-# standards — carpeta de referencia
+# Principios de ingeniería
 
-> **Para:** quien arranca o mantiene un proyecto (persona o IA) · **Clase:** REGLA ·
-> **Revisado:** 03/12/2026
-> **Responde:** ¿qué leo antes de arrancar o tocar un proyecto, y en qué orden?
+[21 casos de aplicación](CASOS.md) · [English](README.md) · [![Documentación](https://github.com/Benicere/engineering-principles/actions/workflows/ci.yml/badge.svg)](https://github.com/Benicere/engineering-principles/actions/workflows/ci.yml)
 
-Reglas, arquetipos y protocolos para arrancar y mantener proyectos de forma **uniforme**,
-sin que la novedad oxide lo que ya aprendimos. Salieron de errores reales de `alpha_bot`,
-`work_finder`, los servicios y las webs de clientes.
+Durante 42 días, cuatro de las cinco tareas del recolector estuvieron caídas aunque
+el proceso seguía activo. Desde entonces controlo cuándo se escribió por última vez en cada tabla.
+
+```mermaid
+flowchart LR
+    A["Proceso activo"] --> B["Última escritura por tabla"]
+    B --> C{"¿Datos al día?"}
+    C -->|Sí| D["Seguir"]
+    C -->|No| E["Avisar qué fuente se atrasó"]
+```
+
+Podés seguir el [informe del incidente](https://github.com/Benicere/alpha-bot/blob/main/docs/postmortems/2026-04-15_collector_zombie.md)
+hasta el [control de frescura](https://github.com/Benicere/alpha-bot/blob/main/tools/ops/healthcheck.py).
+En el [índice de casos](CASOS.md) cada regla lleva a una versión concreta de un proyecto público.
 
 ## Cómo se usa
 
@@ -42,12 +51,6 @@ sin que la novedad oxide lo que ya aprendimos. Salieron de errores reales de `al
 
 Cada arquetipo cierra con la triada **Frontend / Backend / DB**: qué exige, qué es N/A y qué
 complementos lleva.
-
-## Compañero ejecutable
-
-`web-scaffold` (repo privado) es la **plantilla clonable** del
-arquetipo 40: implementa el estándar en código (no en prompt) y trae los esqueletos de
-`50_DOCUMENTATION.md`. Clonás y arrancás.
 
 ## De dónde copiar (código ya probado)
 
