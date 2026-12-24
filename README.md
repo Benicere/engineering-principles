@@ -54,3 +54,7 @@ follow and why. An exception without a written reason counts as a violation.
 [utilidades-web](https://github.com/Benicere/utilidades-web) ·
 [lista-tareas-app](https://github.com/Benicere/lista-tareas-app) ·
 [jarvis](https://github.com/Benicere/jarvis)
+
+## License
+
+MIT. See [LICENSE](LICENSE).

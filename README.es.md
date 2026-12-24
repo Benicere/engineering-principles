@@ -78,3 +78,7 @@ No sirve como referencia lo que es del dominio de trading: `src/signals/`, `src/
 
 Proyectos .NET / juego cliente-servidor (Imperium AO) y carpetas de assets/contenido
 (LinkAO) **no** están cubiertos acá. Son otro ecosistema.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
