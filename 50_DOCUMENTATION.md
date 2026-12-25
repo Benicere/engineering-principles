@@ -439,7 +439,7 @@ gris chico sobre gris y no dejaba acercarse a una pieza.
   proyecto.
 - **Secretos**: en `.env` / `.env.local` y en el gestor de contraseñas. `INFRA.md` dice *dónde*
   están y *quién* los tiene, nunca el valor.
-- **En la doc versionada**: placeholders (`$VPS`, `botuser@IP_DEL_VPS`).
+- **En la doc versionada**: placeholders (`$VPS`, `deploy@IP_DEL_VPS`).
 - **Chequeo antes de publicar un repo**: `gitleaks` + `grep` de IPs y tokens sobre los `.md` y
   `.tex` versionados. Si algo aparece en el historial, se anota y se rota; el historial no se
   reescribe.
